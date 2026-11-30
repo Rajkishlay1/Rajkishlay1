@@ -1,10 +1,12 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 """
 Auto-updates assets/live_builder_snapshot.svg every 6 hours via GitHub Actions.
 Fetches live GitHub stats for Rajkishlay1 and renders a dark-mode Bento Builder Card.
+Also reads live plants/kWp counts from the README.md (updated by S2 cron) for 100% DB sync.
 """
 import json
 import os
+import re
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from html import escape
@@ -24,9 +26,41 @@ def gh_get(url: str) -> dict | list:
         return json.loads(r.read().decode("utf-8"))
 
 
+def fetch_live_fleet_stats() -> tuple[int, str]:
+    """
+    Reads the live README.md from GitHub (updated by S2 cron every few hours)
+    and extracts the current plants count and kWp capacity.
+    Returns (plants: int, kwp: str) e.g. (191, "775.19")
+    """
+    try:
+        token = os.getenv("GITHUB_TOKEN")
+        headers = {"User-Agent": "Rajkishlay1-Profile-Updater", "Accept": "application/vnd.github+json"}
+        if token:
+            headers["Authorization"] = f"Bearer {token}"
+        url = f"https://api.github.com/repos/{USERNAME}/{USERNAME}/contents/README.md"
+        req = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(req, timeout=15) as r:
+            data = json.loads(r.read().decode("utf-8"))
+        import base64
+        readme_text = base64.b64decode(data["content"]).decode("utf-8")
+        # Match: "191 commercial and residential plants" or "775.19 kWp installed solar capacity"
+        plants_match = re.search(r"(\d+)\s+commercial and residential plants", readme_text)
+        kwp_match    = re.search(r"([\d]+\.[\d]+)\s+kWp installed solar capacity", readme_text)
+        plants = int(plants_match.group(1)) if plants_match else 191
+        kwp    = kwp_match.group(1) if kwp_match else "775.19"
+        print(f"[LiveSync] README → {plants} plants, {kwp} kWp")
+        return plants, kwp
+    except Exception as e:
+        print(f"[LiveSync] README parse failed ({e}), using fallback defaults")
+        return 191, "775.19"
+
+
 def main():
     user = gh_get(f"https://api.github.com/users/{USERNAME}")
     repos = gh_get(f"https://api.github.com/users/{USERNAME}/repos?per_page=100&type=owner")
+
+    # ── Live fleet stats from S2-synced README ─────────────────────────────────
+    live_plants, live_kwp = fetch_live_fleet_stats()
 
     public_repos = user.get("public_repos", 0)
     followers = user.get("followers", 0)
@@ -88,7 +122,7 @@ def main():
   <text x="176" y="120" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" text-anchor="middle">KISHLAY RAJ</text>
   <text x="176" y="144" fill="#00D4FF" font-family="Consolas, monospace" font-size="11" font-weight="700" text-anchor="middle">LEAD BACKEND &amp; IOT ARCHITECT</text>
   <rect x="92" y="162" width="168" height="24" rx="12" fill="#0F2942" stroke="#00D4FF" stroke-width="0.8"/>
-  <text x="176" y="178" fill="#E0F2FE" font-family="Consolas, monospace" font-size="10" text-anchor="middle">179 PLANTS · 150K+ PKTS/DAY</text>
+  <text x="176" y="178" fill="#E0F2FE" font-family="Consolas, monospace" font-size="10" text-anchor="middle">{live_plants} PLANTS · 150K+ PKTS/DAY</text>
 
   <text x="44" y="248" fill="#94A3B8" font-family="Consolas, monospace" font-size="10">LOCATION: GREATER NOIDA, INDIA</text>
   <text x="44" y="268" fill="#94A3B8" font-family="Consolas, monospace" font-size="10">STACK: PYTHON · DJANGO · MQTT · AWS</text>

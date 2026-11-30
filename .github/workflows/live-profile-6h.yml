@@ -25,6 +25,72 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/update_live_profile.py
 
+      - name: 🔄 Sync Typing SVG in README with live plants/kWp
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python - <<'EOF'
+          import re, json, base64, urllib.request, os, urllib.parse
+
+          TOKEN    = os.environ["GITHUB_TOKEN"]
+          USERNAME = "Rajkishlay1"
+          REPO     = f"{USERNAME}/{USERNAME}"
+
+          def gh(method, path, data=None):
+              url  = f"https://api.github.com{path}"
+              body = json.dumps(data).encode() if data else None
+              req  = urllib.request.Request(url, data=body, method=method, headers={
+                  "Authorization": f"Bearer {TOKEN}",
+                  "Accept": "application/vnd.github+json",
+                  "User-Agent": "CHAMP-LiveSync/3.0",
+                  "Content-Type": "application/json",
+              })
+              with urllib.request.urlopen(req, timeout=15) as r:
+                  return json.loads(r.read())
+
+          # 1. Fetch README
+          info   = gh("GET", f"/repos/{REPO}/contents/README.md")
+          readme = base64.b64decode(info["content"]).decode("utf-8")
+          sha    = info["sha"]
+
+          # 2. Extract live numbers
+          plants_m = re.search(r"(\d+)\s+commercial and residential plants", readme)
+          kwp_m    = re.search(r"([\d]+\.[\d]+)\s+kWp installed solar capacity", readme)
+          plants   = plants_m.group(1) if plants_m else None
+          kwp      = kwp_m.group(1)    if kwp_m    else None
+
+          if not plants or not kwp:
+              print("Could not extract plants/kWp from README, skipping Typing SVG update")
+              exit(0)
+
+          print(f"Live stats → {plants} plants, {kwp} kWp")
+
+          # 3. Replace Typing SVG URL numbers in README
+          #    Matches: Managing+NNN+Solar+Plants+%7C+NNN.NN+kWp+Installed+Capacity
+          new_readme = re.sub(
+              r"Managing\+\d+\+Solar\+Plants\+%7C\+[\d]+\.[\d]+\+kWp\+Installed\+Capacity",
+              f"Managing+{plants}+Solar+Plants+%7C+{urllib.parse.quote(kwp + ' kWp Installed Capacity', safe='+')}",
+              readme
+          )
+          new_readme = re.sub(
+              r"Managing\+\d+\+Solar\+Plants\+%7C\+[\d.]+\+kWp\+Installed",
+              f"Managing+{plants}+Solar+Plants+%7C+{kwp}+kWp+Installed",
+              new_readme
+          )
+
+          if new_readme == readme:
+              print("Typing SVG already up-to-date, no change needed")
+              exit(0)
+
+          # 4. Push updated README
+          gh("PUT", f"/repos/{REPO}/contents/README.md", {
+              "message": f"chore: sync Typing SVG → {plants} plants, {kwp} kWp (live DB)",
+              "content": base64.b64encode(new_readme.encode("utf-8")).decode("ascii"),
+              "sha": sha,
+          })
+          print(f"README Typing SVG updated → {plants} plants, {kwp} kWp")
+          EOF
+
       - name: 💾 Commit & Push if changed
         run: |
           git config user.name "github-actions[bot]"
