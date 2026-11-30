@@ -7,7 +7,7 @@
 
 <!-- DYNAMIC TYPING SVG -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&random=false&width=750&lines=Lead+Backend+%26+Distributed+Systems+Engineer;Managing+191+Solar+Plants+%7C+775.19+kWp+Installed+Capacity;4%2C914%2B+Live+Dataloggers+%7C+145%2B+Industrial+Inverters;150K%2B+Packets%2FDay+%7C+Sub-2-Min+Intervals+%7C+99.9%25+Uptime;IoT+Telemetry+%7C+TimescaleDB+%7C+Mosquitto+mTLS+%7C+Modbus+RTU" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&random=false&width=750&lines=Lead+Backend+%26+Distributed+Systems+Engineer;Managing+189+Solar+Plants+%7C+765.19%20kWp%20Installed%20Capacity;4%2C914%2B+Live+Dataloggers+%7C+145%2B+Industrial+Inverters;150K%2B+Packets%2FDay+%7C+Sub-2-Min+Intervals+%7C+99.9%25+Uptime;IoT+Telemetry+%7C+TimescaleDB+%7C+Mosquitto+mTLS+%7C+Modbus+RTU" alt="Typing SVG" />
 </a>
 
 <br/><br/>
