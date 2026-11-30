@@ -68,14 +68,9 @@ jobs:
           # 3. Replace Typing SVG URL numbers in README
           #    Matches: Managing+NNN+Solar+Plants+%7C+NNN.NN+kWp+Installed+Capacity
           new_readme = re.sub(
-              r"Managing\+\d+\+Solar\+Plants\+%7C\+[\d]+\.[\d]+\+kWp\+Installed\+Capacity",
-              f"Managing+{plants}+Solar+Plants+%7C+{urllib.parse.quote(kwp + ' kWp Installed Capacity', safe='+')}",
+              r"Managing\+\d+\+Solar\+Plants\+%7C\+[\d.]+\+kWp\+Installed\+Capacity",
+              f"Managing+{plants}+Solar+Plants+%7C+{kwp}+kWp+Installed+Capacity",
               readme
-          )
-          new_readme = re.sub(
-              r"Managing\+\d+\+Solar\+Plants\+%7C\+[\d.]+\+kWp\+Installed",
-              f"Managing+{plants}+Solar+Plants+%7C+{kwp}+kWp+Installed",
-              new_readme
           )
 
           if new_readme == readme:
@@ -98,6 +93,7 @@ jobs:
           git add assets/live_builder_snapshot.svg
           if ! git diff --staged --quiet; then
             git commit -m "chore: auto-update live profile snapshot (6h cycle)"
+            git pull --rebase origin main
             git push
           else
             echo "No changes to commit."
