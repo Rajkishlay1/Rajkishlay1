@@ -93,6 +93,19 @@ jobs:
                   new_readme
               )
 
+          # Sync Architecture ASCII box & SolarHub Dashboard table row
+          box_line = f" • {plants} Plants & {kwp} kWp UI".ljust(30)
+          new_readme = re.sub(
+              r"│ • \d+ Plants & [\d.]+ kWp UI\s*│",
+              f"│{box_line}│",
+              new_readme
+          )
+          new_readme = re.sub(
+              r"Production Solar Management Dashboard \(\d+ Plants, [\d.]+ kWp\)",
+              f"Production Solar Management Dashboard ({plants} Plants, {kwp} kWp)",
+              new_readme
+          )
+
           if new_readme == readme:
               print("Typing SVG already up-to-date, no change needed")
               exit(0)

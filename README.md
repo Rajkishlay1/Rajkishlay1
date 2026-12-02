@@ -110,7 +110,7 @@ Distributed multi-server high-availability ecosystem running across dedicated AW
                                                                     │   SolarHub Client Portal     │
                                                                     ├──────────────────────────────┤
                                                                     │ • solarhub.involtics.com     │
-                                                                    │ • 150 Plants & 623.19 kWp UI │
+                                                                    │ • 193 Plants & 783.19 kWp UI │
                                                                     │ • Real-time React Dashboard  │
                                                                     │ • Live Energy Flow & Alarms  │
                                                                     └──────────────────────────────┘
@@ -121,7 +121,7 @@ Distributed multi-server high-availability ecosystem running across dedicated AW
 | **Edge Web & Corporate** | `watthut.com`<br/>`involtics.com` | High-availability Nginx edge proxy, SSL auto-rotation, corporate web applications |
 | **Global & India RMS** | `rmsdb.involtics.com`<br/>`rmsindapp.involtics.com`<br/>`rmsapp.involtics.com` | Primary relational database cluster, India Data Center RMS application, Global App backend |
 | **Telemetry & Ingestion Engine** | `dbdemo.involtics.com` | Python/Django 5, Gunicorn, Mosquitto MQTT, TimescaleDB Hypertables, Celery/Redis, NBI OpenAPI |
-| **SolarHub Dashboard** | `solarhub.involtics.com` | Production Solar Management Dashboard (150 Plants, 623.19 kWp), Real-time Flow Visualizations |
+| **SolarHub Dashboard** | `solarhub.involtics.com` | Production Solar Management Dashboard (193 Plants, 783.19 kWp), Real-time Flow Visualizations |
 
 ---
 
