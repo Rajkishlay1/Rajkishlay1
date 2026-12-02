@@ -3,6 +3,11 @@ name: 🔄 Live GitHub Profile Snapshot (Every 6 Hours)
 on:
   schedule:
     - cron: '0 */6 * * *'
+  push:
+    branches:
+      - main
+    paths:
+      - 'README.md'
   workflow_dispatch:
 
 permissions:
@@ -10,6 +15,7 @@ permissions:
 
 jobs:
   update-profile-svg:
+    if: github.event_name != 'push' || startsWith(github.event.head_commit.message, 'Auto-sync live telemetry')
     runs-on: ubuntu-latest
     steps:
       - name: 📥 Checkout repo
@@ -30,7 +36,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python - <<'EOF'
-          import re, json, base64, urllib.request, os, urllib.parse
+          import re, json, base64, urllib.request, os
 
           TOKEN    = os.environ["GITHUB_TOKEN"]
           USERNAME = "Rajkishlay1"
@@ -42,48 +48,61 @@ jobs:
               req  = urllib.request.Request(url, data=body, method=method, headers={
                   "Authorization": f"Bearer {TOKEN}",
                   "Accept": "application/vnd.github+json",
-                  "User-Agent": "CHAMP-LiveSync/3.0",
+                  "User-Agent": "CHAMP-LiveSync/3.1",
                   "Content-Type": "application/json",
               })
               with urllib.request.urlopen(req, timeout=15) as r:
                   return json.loads(r.read())
 
-          # 1. Fetch README
           info   = gh("GET", f"/repos/{REPO}/contents/README.md")
           readme = base64.b64decode(info["content"]).decode("utf-8")
           sha    = info["sha"]
 
-          # 2. Extract live numbers
-          plants_m = re.search(r"(\d+)\s+commercial and residential plants", readme)
-          kwp_m    = re.search(r"([\d]+\.[\d]+)\s+kWp installed solar capacity", readme)
-          plants   = plants_m.group(1) if plants_m else None
-          kwp      = kwp_m.group(1)    if kwp_m    else None
+          plants_m  = re.search(r"(\d+)\s+commercial and residential plants", readme)
+          kwp_m     = re.search(r"([\d]+\.[\d]+)\s+kWp installed solar capacity", readme)
+          loggers_m = re.search(r"([\d,]+)\+\s+live dataloggers", readme)
+          inv_m     = re.search(r"([\d,]+)\+\s+industrial inverters", readme)
+
+          plants  = plants_m.group(1)  if plants_m  else None
+          kwp     = kwp_m.group(1)     if kwp_m     else None
+          loggers = loggers_m.group(1) if loggers_m else None
+          inv     = inv_m.group(1)     if inv_m     else None
 
           if not plants or not kwp:
-              print("Could not extract plants/kWp from README, skipping Typing SVG update")
+              print("Could not extract plants/kWp from README, skipping")
               exit(0)
 
-          print(f"Live stats → {plants} plants, {kwp} kWp")
+          print(f"Live stats -> {plants} plants, {kwp} kWp, {loggers}+ loggers, {inv}+ inverters")
 
-          # 3. Replace Typing SVG URL numbers in README
-          #    Matches: Managing+NNN+Solar+Plants+%7C+NNN.NN+kWp+Installed+Capacity
           new_readme = re.sub(
-              r"Managing\+\d+\+Solar\+Plants\+%7C\+[\d.]+\+kWp\+Installed\+Capacity",
+              r"Managing\+\d+\+Solar\+Plants\+%7C\+[\d.]+(?:\+|%20)kWp(?:\+|%20)Installed(?:\+|%20)Capacity",
               f"Managing+{plants}+Solar+Plants+%7C+{kwp}+kWp+Installed+Capacity",
               readme
           )
+          if loggers:
+              enc_log = loggers.replace(",", "%2C")
+              new_readme = re.sub(
+                  r"[\d%2C]+%2B\+Live\+Dataloggers",
+                  f"{enc_log}%2B+Live+Dataloggers",
+                  new_readme
+              )
+          if inv:
+              new_readme = re.sub(
+                  r"\d+%2B\+Industrial\+Inverters",
+                  f"{inv}%2B+Industrial+Inverters",
+                  new_readme
+              )
 
           if new_readme == readme:
               print("Typing SVG already up-to-date, no change needed")
               exit(0)
 
-          # 4. Push updated README
           gh("PUT", f"/repos/{REPO}/contents/README.md", {
-              "message": f"chore: sync Typing SVG → {plants} plants, {kwp} kWp (live DB)",
+              "message": f"chore: sync Typing SVG -> {plants} plants, {kwp} kWp (live DB)",
               "content": base64.b64encode(new_readme.encode("utf-8")).decode("ascii"),
               "sha": sha,
           })
-          print(f"README Typing SVG updated → {plants} plants, {kwp} kWp")
+          print(f"README Typing SVG updated -> {plants} plants, {kwp} kWp")
           EOF
 
       - name: 💾 Commit & Push if changed
