@@ -7,7 +7,7 @@
 
 <!-- DYNAMIC TYPING SVG -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&random=false&width=750&lines=Lead+Backend+%26+Distributed+Systems+Engineer;Managing+206+Solar+Plants+%7C+819.79+kWp+Installed+Capacity;4%2C914%2B+Live+Dataloggers+%7C+159%2B+Industrial+Inverters;150K%2B+Packets%2FDay+%7C+Sub-2-Min+Intervals+%7C+99.9%25+Uptime;IoT+Telemetry+%7C+TimescaleDB+%7C+Mosquitto+mTLS+%7C+Modbus+RTU" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&random=false&width=750&lines=Lead+Backend+%26+Distributed+Systems+Engineer;Managing+207+Solar+Plants+%7C+822.79+kWp+Installed+Capacity;4%2C914%2B+Live+Dataloggers+%7C+160%2B+Industrial+Inverters;150K%2B+Packets%2FDay+%7C+Sub-2-Min+Intervals+%7C+99.9%25+Uptime;IoT+Telemetry+%7C+TimescaleDB+%7C+Mosquitto+mTLS+%7C+Modbus+RTU" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -110,7 +110,7 @@ Distributed multi-server high-availability ecosystem running across dedicated AW
                                                                     │   SolarHub Client Portal     │
                                                                     ├──────────────────────────────┤
                                                                     │ • solarhub.involtics.com     │
-                                                                    │ • 206 Plants & 819.79 kWp UI │
+                                                                    │ • 207 Plants & 822.79 kWp UI │
                                                                     │ • Real-time React Dashboard  │
                                                                     │ • Live Energy Flow & Alarms  │
                                                                     └──────────────────────────────┘
@@ -121,7 +121,7 @@ Distributed multi-server high-availability ecosystem running across dedicated AW
 | **Edge Web & Corporate** | `watthut.com`<br/>`involtics.com` | High-availability Nginx edge proxy, SSL auto-rotation, corporate web applications |
 | **Global & India RMS** | `rmsdb.involtics.com`<br/>`rmsindapp.involtics.com`<br/>`rmsapp.involtics.com` | Primary relational database cluster, India Data Center RMS application, Global App backend |
 | **Telemetry & Ingestion Engine** | `dbdemo.involtics.com` | Python/Django 5, Gunicorn, Mosquitto MQTT, TimescaleDB Hypertables, Celery/Redis, NBI OpenAPI |
-| **SolarHub Dashboard** | `solarhub.involtics.com` | Production Solar Management Dashboard (206 Plants, 819.79 kWp), Real-time Flow Visualizations |
+| **SolarHub Dashboard** | `solarhub.involtics.com` | Production Solar Management Dashboard (207 Plants, 822.79 kWp), Real-time Flow Visualizations |
 
 ---
 
