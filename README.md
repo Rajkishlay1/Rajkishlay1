@@ -7,7 +7,7 @@
 
 <!-- DYNAMIC TYPING SVG -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&random=false&width=750&lines=Lead+Backend+%26+Distributed+Systems+Engineer;Managing+213+Solar+Plants+%7C+855.79+kWp+Installed+Capacity;Live+99.35+kW+Generating+%7C+100.05+kWh+Today+%7C+72.13+MWh+Total;4%2C914%2B+Live+Dataloggers+%7C+168%2B+Industrial+Inverters;150K%2B+Packets%2FDay+%7C+Sub-2-Min+Intervals+%7C+99.9%25+Uptime;IoT+Telemetry+%7C+TimescaleDB+%7C+Mosquitto+mTLS+%7C+Modbus+RTU" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&random=false&width=750&lines=Lead+Backend+%26+Distributed+Systems+Engineer;Managing+213+Solar+Plants+%7C+855.79+kWp+Installed+Capacity;Live+111.68+kW+Generating+%7C+131.31+kWh+Today+%7C+72.37+MWh+Total;4%2C914%2B+Live+Dataloggers+%7C+168%2B+Industrial+Inverters;150K%2B+Packets%2FDay+%7C+Sub-2-Min+Intervals+%7C+99.9%25+Uptime;IoT+Telemetry+%7C+TimescaleDB+%7C+Mosquitto+mTLS+%7C+Modbus+RTU" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -68,7 +68,7 @@
 
 High-impact **Lead Backend & Distributed Systems Engineer** with **4+ years of production experience** architecting mission-critical IoT telemetry backends, high-concurrency event-driven architectures, and distributed renewable energy monitoring platforms.
 
-- ☀️ **Production Fleet Scale (Verified Live):** Direct architecture owner of Involtics SolarHub platform managing **855.79 kWp installed solar capacity** across **213 commercial and residential plants**, **4,914+ live dataloggers**, and **168+ industrial inverters**, generating **72.13 MWh cumulative** (**12,634.26 kWh/mo**) with **99.9% uptime**.
+- ☀️ **Production Fleet Scale (Verified Live):** Direct architecture owner of Involtics SolarHub platform managing **855.79 kWp installed solar capacity** across **213 commercial and residential plants**, **4,914+ live dataloggers**, and **168+ industrial inverters**, generating **72.37 MWh cumulative** (**12,746.86 kWh/mo**) with **99.9% uptime**.
 - ⚡ **High-Throughput Telemetry Pipeline:** Operating clustered **Mosquitto MQTT brokers** (TLS/mTLS) ingesting **150,000+ daily telemetry packets (~2 min 15 sec cadence)** (~2-minute telemetry intervals) with peak bursts exceeding **1,700 messages/sec** and zero message loss.
 - 🗄️ **Time-Series Optimization:** Architected partitioned **TimescaleDB hypertables** with automated chunk compression and compound indexing, slashing dashboard analytical query latency by **95%** across **100M+ historical telemetry records**.
 - 🔄 **Enterprise Protocols & Remote Control:** Implemented bidirectional inverter telemetry and parameter control supporting **GB3024 ASCII CRC-16 protocol** and **Deye Modbus RTU V133 protocol** for active/reactive power regulation, work modes, and smart meter integration.
@@ -90,9 +90,9 @@ High-impact **Lead Backend & Distributed Systems Engineer** with **4+ years of p
 
 | ⚡ Real-Time Generating Power | 🏭 Installed Capacity | ☀️ Daily Production | 📅 Monthly Production | 🔋 Total Production | 🌐 Active Fleet |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **99.35 kW** | **855.79 kWp** | **100.05 kWh** | **12,634.26 kWh** | **72.13 MWh** | **213 Plants • 4,914+ Loggers • 168+ Inverters** |
+| **111.68 kW** | **855.79 kWp** | **131.31 kWh** | **12,746.86 kWh** | **72.37 MWh** | **213 Plants • 4,914+ Loggers • 168+ Inverters** |
 
-<sub>🔄 Auto-synced live from `dbdemo.involtics.com` (`involtics_db`) • Last synced: `17 Dec 2026, 11:01 AM IST`</sub>
+<sub>🔄 Auto-synced live from `dbdemo.involtics.com` (`involtics_db`) • Last synced: `17 Dec 2026, 11:30 AM IST`</sub>
 
 </div>
 <!-- LIVE_PRODUCTION_KPI_END -->
@@ -167,7 +167,7 @@ Distributed multi-server high-availability ecosystem running across dedicated AW
 
 ### 🚀 **Lead Backend & Cloud Systems Engineer** | *Watthut Electronics / Involtics India LLP*
 *Jan 2025 – Present | Greater Noida, India*
-- Direct end-to-end architecture ownership of centralized solar IoT platform managing **855.79 kWp installed solar capacity** across **213 commercial and residential plants**, **4,914+ live dataloggers**, and **168+ industrial inverters** (**72.13 MWh cumulative generation**, **99.9% uptime**).
+- Direct end-to-end architecture ownership of centralized solar IoT platform managing **855.79 kWp installed solar capacity** across **213 commercial and residential plants**, **4,914+ live dataloggers**, and **168+ industrial inverters** (**72.37 MWh cumulative generation**, **99.9% uptime**).
 - Architected enterprise **Mosquitto MQTT ingestion engine** handling **150,000+ daily telemetry packets (~2 min 15 sec cadence)** (~2-minute telemetry intervals) with peak bursts exceeding **1,700 msgs/sec** and zero packet drops.
 - Designed partitioned **TimescaleDB hypertables** with automated chunk retention and compression, slashing analytical dashboard query latency by **95%** across **100M+ rows**.
 - Implemented full-duplex remote inverter parameter control using **GB3024 ASCII CRC-16** and **Deye Modbus RTU V133**, enabling remote grid-tied/zero-export limits and work-mode switching.

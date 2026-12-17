@@ -145,18 +145,18 @@
   <g transform="translate(30, 305)">
     <rect x="0" y="0" width="205" height="60" rx="10" fill="#0B132B" stroke="#1E293B" stroke-width="1" />
     <text x="16" y="22" class="metric-lbl">Real-time Power</text>
-    <text id="metric-realtime-kw" x="16" y="46" font-family="'Segoe UI', sans-serif" font-weight="700" font-size="20" fill="#38BDF8">99.35 <tspan font-size="12" fill="#94A3B8">kW</tspan></text>
+    <text id="metric-realtime-kw" x="16" y="46" font-family="'Segoe UI', sans-serif" font-weight="700" font-size="20" fill="#38BDF8">111.68 <tspan font-size="12" fill="#94A3B8">kW</tspan></text>
 
     <rect x="218" y="0" width="205" height="60" rx="10" fill="#0B132B" stroke="#1E293B" stroke-width="1" />
     <text x="234" y="22" class="metric-lbl">Daily Production</text>
-    <text id="metric-daily-kwh" x="234" y="46" font-family="'Segoe UI', sans-serif" font-weight="700" font-size="20" fill="#34D399">100.05 <tspan font-size="12" fill="#94A3B8">kWh</tspan></text>
+    <text id="metric-daily-kwh" x="234" y="46" font-family="'Segoe UI', sans-serif" font-weight="700" font-size="20" fill="#34D399">131.31 <tspan font-size="12" fill="#94A3B8">kWh</tspan></text>
 
     <rect x="436" y="0" width="212" height="60" rx="10" fill="#0B132B" stroke="#1E293B" stroke-width="1" />
     <text x="452" y="22" class="metric-lbl">Monthly Production</text>
-    <text id="metric-monthly-kwh" x="452" y="46" font-family="'Segoe UI', sans-serif" font-weight="700" font-size="20" fill="#60A5FA">12,634.26 <tspan font-size="12" fill="#94A3B8">kWh</tspan></text>
+    <text id="metric-monthly-kwh" x="452" y="46" font-family="'Segoe UI', sans-serif" font-weight="700" font-size="20" fill="#60A5FA">12,746.86 <tspan font-size="12" fill="#94A3B8">kWh</tspan></text>
 
     <rect x="661" y="0" width="199" height="60" rx="10" fill="#0B132B" stroke="#1E293B" stroke-width="1" />
     <text x="677" y="22" class="metric-lbl">Total Production</text>
-    <text id="metric-total-mwh" x="677" y="46" font-family="'Segoe UI', sans-serif" font-weight="700" font-size="20" fill="#F59E0B">72.13 <tspan font-size="12" fill="#94A3B8">MWh</tspan></text>
+    <text id="metric-total-mwh" x="677" y="46" font-family="'Segoe UI', sans-serif" font-weight="700" font-size="20" fill="#F59E0B">72.37 <tspan font-size="12" fill="#94A3B8">MWh</tspan></text>
   </g>
 </svg>
