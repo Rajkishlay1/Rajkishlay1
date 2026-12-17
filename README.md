@@ -7,7 +7,7 @@
 
 <!-- DYNAMIC TYPING SVG -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&random=false&width=750&lines=Lead+Backend+%26+Distributed+Systems+Engineer;Managing+213+Solar+Plants+%7C+855.79+kWp+Installed+Capacity;Live+111.68+kW+Generating+%7C+131.31+kWh+Today+%7C+72.37+MWh+Total;4%2C914%2B+Live+Dataloggers+%7C+168%2B+Industrial+Inverters;150K%2B+Packets%2FDay+%7C+Sub-2-Min+Intervals+%7C+99.9%25+Uptime;IoT+Telemetry+%7C+TimescaleDB+%7C+Mosquitto+mTLS+%7C+Modbus+RTU" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&random=false&width=750&lines=Lead+Backend+%26+Distributed+Systems+Engineer;Managing+213+Solar+Plants+%7C+855.79+kWp+Installed+Capacity;Live+123.70+kW+%7C+159.98+kWh+Today+%7C+12736.57+kWh%2FMo+%7C+72.22+MWh;4%2C914%2B+Live+Dataloggers+%7C+168%2B+Industrial+Inverters;150K%2B+Packets%2FDay+%7C+Sub-2-Min+Intervals+%7C+99.9%25+Uptime" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -68,14 +68,12 @@
 
 High-impact **Lead Backend & Distributed Systems Engineer** with **4+ years of production experience** architecting mission-critical IoT telemetry backends, high-concurrency event-driven architectures, and distributed renewable energy monitoring platforms.
 
-- ☀️ **Production Fleet Scale (Verified Live):** Direct architecture owner of Involtics SolarHub platform managing **855.79 kWp installed solar capacity** across **213 commercial and residential plants**, **4,914+ live dataloggers**, and **168+ industrial inverters**, generating **72.37 MWh cumulative** (**12,746.86 kWh/mo**) with **99.9% uptime**.
+- ☀️ **Production Fleet Scale (Verified Live):** Direct architecture owner of Involtics SolarHub platform managing **855.79 kWp installed solar capacity** across **213 commercial and residential plants**, **4,914+ live dataloggers**, and **168+ industrial inverters** (**123.70 kW live**, **159.98 kWh/day**, **12736.57 kWh/mo**, **72.22 MWh total**) with **99.9% uptime**.
 - ⚡ **High-Throughput Telemetry Pipeline:** Operating clustered **Mosquitto MQTT brokers** (TLS/mTLS) ingesting **150,000+ daily telemetry packets (~2 min 15 sec cadence)** (~2-minute telemetry intervals) with peak bursts exceeding **1,700 messages/sec** and zero message loss.
 - 🗄️ **Time-Series Optimization:** Architected partitioned **TimescaleDB hypertables** with automated chunk compression and compound indexing, slashing dashboard analytical query latency by **95%** across **100M+ historical telemetry records**.
 - 🔄 **Enterprise Protocols & Remote Control:** Implemented bidirectional inverter telemetry and parameter control supporting **GB3024 ASCII CRC-16 protocol** and **Deye Modbus RTU V133 protocol** for active/reactive power regulation, work modes, and smart meter integration.
-- 📊 **Multi-Type Inverter Telemetry Parity:** Unified `24H / 7D / 30D` power & energy graph contracts (`kW / kWh / delta`) across **Hybrid, String, and On-Grid** inverters, backed by **19 concurrent PostgreSQL/TimescaleDB indexes**, async Celery purge queues, and `systemd OOMScoreAdjust` self-healing.
 - 🌐 **OpenAPI & Third-Party Integration:** Built secure **NBI (Open Platform)** microservice with `X-App-Id` and `X-App-Secret` tokenization for third-party developer telemetry access with customer-level plant isolation.
 - 🤖 **Agentic AI Leadership:** Pioneer in production Agentic AI systems deploying **CHAMP OS** using **LangChain, LangGraph**, and **Anthropic Model Context Protocol (MCP)** for automated telemetry anomaly triage and self-healing cloud pipelines.
-- 🛡️ **International Grid & Cost Governance:** Built plant-local timezone (`AT TIME ZONE`) analytics, SI telemetry contracts, country-specific grid compliance clamping (**CEA / IEEE 1547 / EN 50549**), live AWS EBS rightsizing (`50 -> 20 GiB`), and S3 `30-day` lifecycle governance.
 - 📍 **Location:** Greater Noida, Uttar Pradesh, India
 
 ---
@@ -84,18 +82,6 @@ High-impact **Lead Backend & Distributed Systems Engineer** with **4+ years of p
 <div align="center">
   <img src="./assets/swarm_telemetry.svg" alt="Involtics IoT Telemetry Swarm Network" width="100%"/>
 </div>
-
-<!-- LIVE_PRODUCTION_KPI_START -->
-<div align="center">
-
-| ⚡ Real-Time Generating Power | 🏭 Installed Capacity | ☀️ Daily Production | 📅 Monthly Production | 🔋 Total Production | 🌐 Active Fleet |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| **111.68 kW** | **855.79 kWp** | **131.31 kWh** | **12,746.86 kWh** | **72.37 MWh** | **213 Plants • 4,914+ Loggers • 168+ Inverters** |
-
-<sub>🔄 Auto-synced live from `dbdemo.involtics.com` (`involtics_db`) • Last synced: `17 Dec 2026, 11:30 AM IST`</sub>
-
-</div>
-<!-- LIVE_PRODUCTION_KPI_END -->
 
 <br/>
 
@@ -125,7 +111,7 @@ Distributed multi-server high-availability ecosystem running across dedicated AW
                                                                     ├──────────────────────────────┤
                                                                     │ • solarhub.involtics.com     │
                                                                     │ • 213 Plants & 855.79 kWp UI │
-                                                                    │ • Real-time Angular UI       │
+                                                                    │ • Real-time React Dashboard  │
                                                                     │ • Live Energy Flow & Alarms  │
                                                                     └──────────────────────────────┘
 ```
@@ -148,7 +134,7 @@ Distributed multi-server high-availability ecosystem running across dedicated AW
 | **Backend & Core Languages** | `Python (Advanced)` `Django 5` `Django REST Framework` `FastAPI` `Java` `JavaScript` `Bash Scripting` |
 | **Distributed Systems & IoT** | `MQTT (Mosquitto TLS/mTLS)` `Modbus RTU/TCP` `GB3024 ASCII` `WebSockets` `Redis Pub/Sub` `Celery Task Queues` |
 | **Databases & Time-Series** | `TimescaleDB (Hypertables & Compression)` `PostgreSQL` `PgBouncer` `Redis Caching` `MySQL` `SQL Tuning` |
-| **AI Agents & LLM Systems** | `Anthropic Model Context Protocol (MCP)` `LangChain` `LangGraph` `Autonomous Agent Loops` `Multi-Agent Tool Calling` `WAL Checkpointed Cloud Orchestration` `Multi-Account Quota Rotation` |
+| **AI Agents & LLM Systems** | `Anthropic Model Context Protocol (MCP)` `LangChain` `LangGraph` `Autonomous Agent Loops` `Multi-Agent Tool Calling` |
 | **Cloud & DevOps** | `AWS (EC2, VPC, EBS, Security Groups, IAM)` `Linux Administration (Ubuntu)` `Nginx Reverse Proxy` `Gunicorn` `Docker` |
 | **Multi-Cloud Governance** | `Dual-Remote Mirroring (GitHub + GitLab)` `Automated Multi-Server Daily Backups` `Zero-Downtime Deployment` |
 
@@ -167,14 +153,12 @@ Distributed multi-server high-availability ecosystem running across dedicated AW
 
 ### 🚀 **Lead Backend & Cloud Systems Engineer** | *Watthut Electronics / Involtics India LLP*
 *Jan 2025 – Present | Greater Noida, India*
-- Direct end-to-end architecture ownership of centralized solar IoT platform managing **855.79 kWp installed solar capacity** across **213 commercial and residential plants**, **4,914+ live dataloggers**, and **168+ industrial inverters** (**72.37 MWh cumulative generation**, **99.9% uptime**).
+- Direct end-to-end architecture ownership of centralized solar IoT platform managing **855.79 kWp installed solar capacity** across **213 commercial and residential plants**, **4,914+ live dataloggers**, and **168+ industrial inverters** (**123.70 kW live**, **159.98 kWh/day**, **12736.57 kWh/mo**, **72.22 MWh total**) with **99.9% uptime**.
 - Architected enterprise **Mosquitto MQTT ingestion engine** handling **150,000+ daily telemetry packets (~2 min 15 sec cadence)** (~2-minute telemetry intervals) with peak bursts exceeding **1,700 msgs/sec** and zero packet drops.
 - Designed partitioned **TimescaleDB hypertables** with automated chunk retention and compression, slashing analytical dashboard query latency by **95%** across **100M+ rows**.
 - Implemented full-duplex remote inverter parameter control using **GB3024 ASCII CRC-16** and **Deye Modbus RTU V133**, enabling remote grid-tied/zero-export limits and work-mode switching.
 - Built secure **NBI (Open Platform)** microservice featuring `X-App-Id` and `X-App-Secret` tokenization, enabling enterprise customers to pull real-time telemetry securely with plant-level isolation.
 - Implemented **Dual-Push Multi-Cloud Git Governance** across GitHub and GitLab with automated branch mirroring and strict organizational repository boundaries.
-- Shipped unified **3-Type Inverter Telemetry Parity** (`Hybrid`, `String`, `On-Grid`) for 24H/7D/30D power & energy graphs, added **19 concurrent composite indexes** + async Celery bulk deletion, eliminating Admin `504` timeouts with PostgreSQL `OOMScoreAdjust=-500` auto-recovery.
-- Executed **AWS Cloud Rightsizing & Multi-Region Readiness** (zero-downtime EBS shrink `50 → 20 GiB`, S3 30-day lifecycle, plant-local timezone boundaries, and country-specific CEA / IEEE 1547 / EN 50549 Modbus clamping).
 - Engineered automated daily backup architecture running server-side cron (`involtics_db`, backend codebase, and frontend build) with automated local disaster-recovery mirroring.
 
 ---
