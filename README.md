@@ -146,29 +146,9 @@ Distributed multi-server high-availability ecosystem running across dedicated AW
 
 ## 🛠️ Tech Stack
 
-<div align="left">
-
-### 💻 Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,java,bash,html,css" alt="Languages" />
+<p align="center">
+  <img src="./assets/tech_stack.svg" alt="Tech Stack — Languages, Frameworks, Databases, Cloud &amp; Tools" width="100%" />
 </p>
-
-### ⚙️ Frameworks & Libraries
-<p>
-  <img src="https://skillicons.dev/icons?i=django,fastapi,react,bootstrap" alt="Frameworks & Libraries" />
-</p>
-
-### 🗄️ Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,sqlite" alt="Databases" />
-</p>
-
-### 🔧 Tools & Technologies
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,aws,linux,nginx,vscode,postman" alt="Tools & Technologies" />
-</p>
-
-</div>
 
 </div>
 
