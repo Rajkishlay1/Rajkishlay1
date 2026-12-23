@@ -140,14 +140,35 @@ Distributed multi-server high-availability ecosystem running across dedicated AW
 | **Databases & Time-Series** | `TimescaleDB (Hypertables & Compression)` `PostgreSQL` `PgBouncer` `Redis Caching` `MySQL` `SQL Tuning` |
 | **AI Agents & LLM Systems** | `Anthropic Model Context Protocol (MCP)` `LangChain` `LangGraph` `Autonomous Agent Loops` `Multi-Agent Tool Calling` |
 | **Cloud & DevOps** | `AWS (EC2, VPC, EBS, Security Groups, IAM)` `Linux Administration (Ubuntu)` `Nginx Reverse Proxy` `Gunicorn` `Docker` |
-| **Multi-Cloud Governance** | `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `Dual-Remote Mirroring (GitHub + GitLab)` `Automated Multi-Server Daily Backups` `Zero-Downtime Deployment` |
+| **Multi-Cloud Governance** | `CodeRabbit AI Reviews` `Dual-Remote Mirroring (GitHub + GitLab)` `Automated Multi-Server Daily Backups` `Zero-Downtime Deployment` |
 
 <br/>
 
-<!-- SKILL ICONS (WITH NAMES) -->
-<p align="center">
-  <img src="./assets/tech_stack.svg" alt="Tech Stack Badges" width="100%" />
+## 🛠️ Tech Stack
+
+<div align="left">
+
+### 💻 Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,java,bash,html,css" alt="Languages" />
 </p>
+
+### ⚙️ Frameworks & Libraries
+<p>
+  <img src="https://skillicons.dev/icons?i=django,fastapi,react,bootstrap" alt="Frameworks & Libraries" />
+</p>
+
+### 🗄️ Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,sqlite" alt="Databases" />
+</p>
+
+### 🔧 Tools & Technologies
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,aws,linux,nginx,vscode,postman" alt="Tools & Technologies" />
+</p>
+
+</div>
 
 </div>
 
