@@ -104,28 +104,29 @@ Distributed multi-server high-availability ecosystem running across dedicated AW
   │     Corporate Edge Web       │ │    Core Relational & RMS     │ │   Telemetry Engine (Inventa) │
   ├──────────────────────────────┤ ├──────────────────────────────┤ ├──────────────────────────────┤
   │ • watthut.com                │ │ • rmsdb.involtics.com        │ │ • dbdemo.involtics.com       │
-  │ • involtics.com              │ │ • rmsindapp.involtics.com    │ │ • String Inverter & 3kW 1-Ph │
-  │ • Corporate Portal & Brand   │ │ • rmsapp.involtics.com       │ │ • MQTT Broker & TimescaleDB  │
-  │ • Edge Nginx & SSL Router    │ │ • India Data Center Core App │ │ • NBI OpenAPI Customer API   │
-  └──────────────────────────────┘ └──────────────────────────────┘ └──────────────┬───────────────┘
-                                                                                   │ API / WS
-                                                                                   ▼
-                                                                    ┌──────────────────────────────┐
-                                                                    │   SolarHub Client Portal     │
-                                                                    ├──────────────────────────────┤
-                                                                    │ • solarhub.involtics.com     │
-                                                                    │ • 232 Plants & 921.07 kWp UI │
-                                                                    │ • Real-time React Dashboard  │
-                                                                    │ • Live Energy Flow & Alarms  │
-                                                                    └──────────────────────────────┘
+  │ • involtics.com              │ │ • rmsindapp.involtics.com    │ │ • Hybrid, String V133 & V119 │
+  │ • Corporate Portal & Brand   │ │ • rmsapp.involtics.com       │ │ • HPL Smart Meter + NBI API  │
+  │ • Edge Nginx & SSL Router    │ │ • India Data Center Core App │ │ • MQTT TLS (8883)+Timescale  │
+  └──────────────────────────────┘ └──────────────────────────────┘ └──────┬───────────────┬───────┘
+                                                                  API / WS │               │ 3-2-1-1-0 Backups
+                                                                           ▼               ▼
+                                                     ┌──────────────────────────┐ ┌──────────────────────────┐
+                                                     │  SolarHub Client Portal  │ │  Security & DR Layer     │
+                                                     ├──────────────────────────┤ ├──────────────────────────┤
+                                                     │ • solarhub.involtics.com │ │ • TOTP MFA & JWT 30m     │
+                                                     │ • 232 Plants & 921.07 kWp│ │ • SHA-256 Audit & FOTA   │
+                                                     │ • Real-time Angular UI   │ │ • S3 Object Lock (30d)   │
+                                                     │ • Live Flow, KPIs & Alert│ │ • Circuit Breaker + CSP  │
+                                                     └──────────────────────────┘ └──────────────────────────┘
 ```
 
 | Server Role | Production Domains / Services | Architecture & Tech Stack |
 | :--- | :--- | :--- |
-| **Edge Web & Corporate** | `watthut.com`<br/>`involtics.com` | High-availability Nginx edge proxy, SSL auto-rotation, corporate web applications |
+| **Edge Web & Corporate** | `watthut.com`<br/>`involtics.com` | High-availability Nginx/Apache edge proxy, Cloudflare WAF/CDN, SSL auto-rotation |
 | **Global & India RMS** | `rmsdb.involtics.com`<br/>`rmsindapp.involtics.com`<br/>`rmsapp.involtics.com` | Primary relational database cluster, India Data Center RMS application, Global App backend |
-| **Telemetry & Ingestion Engine** | `dbdemo.involtics.com` | Python/Django 5, Gunicorn, Mosquitto MQTT, TimescaleDB Hypertables, Celery/Redis, NBI OpenAPI |
-| **SolarHub Dashboard** | `solarhub.involtics.com` | Production Solar Management Dashboard (232 Plants, 921.07 kWp), Real-time Flow Visualizations |
+| **Telemetry & Ingestion Engine** | `dbdemo.involtics.com` | Python/Django, Gunicorn, Mosquitto MQTT (TLS 8883), TimescaleDB, PgBouncer, Celery/Redis, MNRE & NBI OpenAPI, **All-Hardware Parity** (Hybrid, String V133, 1ph On-Grid V119, HPL Smart Meter) |
+| **SolarHub Dashboard** | `solarhub.involtics.com` | Production Angular Solar Management Dashboard (232 Plants, 921.07 kWp), Real-time Energy Flow & Alarms |
+| **Security & DR (Rules 87–99)** | `AWS ap-south-1` | SuperAdmin TOTP MFA, `CommandLog` SHA-256 Hash Chain, Maker-Checker FOTA, Remote-Control Circuit Breaker, `CSP-Report-Only`, **S3 Object Lock (`GOVERNANCE`, 30d)**, GPG Daily Backups |
 
 ---
 
