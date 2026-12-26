@@ -11,7 +11,7 @@
 
 <!-- DYNAMIC TYPING SVG -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&random=false&width=750&lines=Lead+Backend+%26+Distributed+Systems+Engineer;Managing+233+Solar+Plants+%7C+924.07+kWp+Installed+Capacity;Live+24.08+kW+%7C+10.67+kWh+Today+%7C+15101.62+kWh%2FMo+%7C+80.54+MWh;4%2C915%2B+Live+Dataloggers+%7C+185%2B+Industrial+Inverters;150K%2B+Packets%2FDay+%7C+Sub-2-Min+Intervals+%7C+99.9%25+Uptime" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&random=false&width=750&lines=Lead+Backend+%26+Distributed+Systems+Engineer;Managing+233+Solar+Plants+%7C+924.07+kWp+Installed+Capacity;Live+24.08+kW+%7C+10.68+kWh+Today+%7C+15186.02+kWh%2FMo+%7C+80.61+MWh;4%2C915%2B+Live+Dataloggers+%7C+185%2B+Industrial+Inverters;150K%2B+Packets%2FDay+%7C+Sub-2-Min+Intervals+%7C+99.9%25+Uptime" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -72,7 +72,7 @@
 
 High-impact **Lead Backend & Distributed Systems Engineer** with **4+ years of production experience** architecting mission-critical IoT telemetry backends, high-concurrency event-driven architectures, and distributed renewable energy monitoring platforms.
 
-- ☀️ **Production Fleet Scale (Verified Live):** Direct architecture owner of Involtics SolarHub platform managing **924.07 kWp installed solar capacity** across **233 commercial and residential plants**, **4,915+ live dataloggers**, and **185+ industrial inverters** (**24.08 kW live**, **10.67 kWh/day**, **15101.62 kWh/mo**, **80.54 MWh total**) with **99.9% uptime**.
+- ☀️ **Production Fleet Scale (Verified Live):** Direct architecture owner of Involtics SolarHub platform managing **924.07 kWp installed solar capacity** across **233 commercial and residential plants**, **4,915+ live dataloggers**, and **185+ industrial inverters** (**24.08 kW live**, **10.68 kWh/day**, **15186.02 kWh/mo**, **80.61 MWh total**) with **99.9% uptime**.
 - ⚡ **High-Throughput Telemetry Pipeline:** Operating clustered **Mosquitto MQTT brokers** (TLS/mTLS) ingesting **150,000+ daily telemetry packets (~2 min 15 sec cadence)** (~2-minute telemetry intervals) with peak bursts exceeding **1,700 messages/sec** and zero message loss.
 - 🗄️ **Time-Series Optimization:** Architected partitioned **TimescaleDB hypertables** with automated chunk compression and compound indexing, slashing dashboard analytical query latency by **95%** across **100M+ historical telemetry records**.
 - 🔄 **Enterprise Protocols & Remote Control:** Implemented bidirectional inverter telemetry and parameter control supporting **GB3024 ASCII CRC-16 protocol** and **Deye Modbus RTU V133 protocol** for active/reactive power regulation, work modes, and smart meter integration.
@@ -140,7 +140,7 @@ Distributed multi-server high-availability ecosystem running across dedicated AW
 | **Databases & Time-Series** | `TimescaleDB (Hypertables & Compression)` `PostgreSQL` `PgBouncer` `Redis Caching` `MySQL` `SQL Tuning` |
 | **AI Agents & LLM Systems** | `Anthropic Model Context Protocol (MCP)` `LangChain` `LangGraph` `Autonomous Agent Loops` `Multi-Agent Tool Calling` |
 | **Cloud & DevOps** | `AWS (EC2, VPC, EBS, Security Groups, IAM)` `Linux Administration (Ubuntu)` `Nginx Reverse Proxy` `Gunicorn` `Docker` |
-| **Multi-Cloud Governance** | `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `Dual-Remote Mirroring (GitHub + GitLab)` `Automated Multi-Server Daily Backups` `Zero-Downtime Deployment` |
+| **Multi-Cloud Governance** | `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `CodeRabbit AI Reviews` `Dual-Remote Mirroring (GitHub + GitLab)` `Automated Multi-Server Daily Backups` `Zero-Downtime Deployment` |
 
 <br/>
 
@@ -158,7 +158,7 @@ Distributed multi-server high-availability ecosystem running across dedicated AW
 
 ### 🚀 **Lead Backend & Cloud Systems Engineer** | *Watthut Electronics / Involtics India LLP*
 *Jan 2025 – Present | Greater Noida, India*
-- Direct end-to-end architecture ownership of centralized solar IoT platform managing **924.07 kWp installed solar capacity** across **233 commercial and residential plants**, **4,915+ live dataloggers**, and **185+ industrial inverters** (**24.08 kW live**, **10.67 kWh/day**, **15101.62 kWh/mo**, **80.54 MWh total**) with **99.9% uptime**.
+- Direct end-to-end architecture ownership of centralized solar IoT platform managing **924.07 kWp installed solar capacity** across **233 commercial and residential plants**, **4,915+ live dataloggers**, and **185+ industrial inverters** (**24.08 kW live**, **10.68 kWh/day**, **15186.02 kWh/mo**, **80.61 MWh total**) with **99.9% uptime**.
 - Architected enterprise **Mosquitto MQTT ingestion engine** handling **150,000+ daily telemetry packets (~2 min 15 sec cadence)** (~2-minute telemetry intervals) with peak bursts exceeding **1,700 msgs/sec** and zero packet drops.
 - Designed partitioned **TimescaleDB hypertables** with automated chunk retention and compression, slashing analytical dashboard query latency by **95%** across **100M+ rows**.
 - Implemented full-duplex remote inverter parameter control using **GB3024 ASCII CRC-16** and **Deye Modbus RTU V133**, enabling remote grid-tied/zero-export limits and work-mode switching.
