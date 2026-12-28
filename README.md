@@ -126,7 +126,7 @@ Distributed multi-server high-availability ecosystem running across dedicated AW
 | **Global & India RMS** | `rmsdb.involtics.com`<br/>`rmsindapp.involtics.com`<br/>`rmsapp.involtics.com` | Primary relational database cluster, India Data Center RMS application, Global App backend |
 | **Telemetry & Ingestion Engine** | `dbdemo.involtics.com` | Python/Django, Gunicorn, Mosquitto MQTT (TLS 8883), TimescaleDB, PgBouncer, Celery/Redis, MNRE & NBI OpenAPI, **All-Hardware Parity** (Hybrid, String V133, 1ph On-Grid V119, HPL Smart Meter) |
 | **SolarHub Dashboard** | `solarhub.involtics.com` | Production Angular Solar Management Dashboard (232 Plants, 921.07 kWp), Real-time Energy Flow & Alarms |
-| **Security & DR (Rules 87–99)** | `AWS ap-south-1` | SuperAdmin TOTP MFA, `CommandLog` SHA-256 Hash Chain, Maker-Checker FOTA, Remote-Control Circuit Breaker, `CSP-Report-Only`, **S3 Object Lock (`GOVERNANCE`, 30d)**, GPG Daily Backups |
+| **Security & DR** | `AWS ap-south-1` | SuperAdmin TOTP MFA, `CommandLog` SHA-256 Hash Chain, Maker-Checker FOTA, Remote-Control Circuit Breaker, `CSP-Report-Only`, **S3 Object Lock (`GOVERNANCE`, 30d)**, GPG Daily Backups |
 
 ---
 
