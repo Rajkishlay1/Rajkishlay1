@@ -11,7 +11,7 @@
 
 <!-- DYNAMIC TYPING SVG -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&random=false&width=750&lines=Lead+Backend+%26+Distributed+Systems+Engineer;Managing+235+Solar+Plants+%7C+935.07+kWp+Installed+Capacity;Live+21.90+kW+%7C+457.53+kWh+Today+%7C+16511.60+kWh%2FMo+%7C+83.74+MWh;4%2C916%2B+Live+Dataloggers+%7C+187%2B+Industrial+Inverters;150K%2B+Packets%2FDay+%7C+Sub-2-Min+Intervals+%7C+99.9%25+Uptime" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&random=false&width=750&lines=Lead+Backend+%26+Distributed+Systems+Engineer;Managing+235+Solar+Plants+%7C+935.07+kWp+Installed+Capacity;Live+21.90+kW+%7C+457.53+kWh+Today+%7C+16432.00+kWh%2FMo+%7C+83.68+MWh;4%2C916%2B+Live+Dataloggers+%7C+187%2B+Industrial+Inverters;150K%2B+Packets%2FDay+%7C+Sub-2-Min+Intervals+%7C+99.9%25+Uptime" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -72,7 +72,7 @@
 
 High-impact **Lead Backend & Distributed Systems Engineer** with **4+ years of production experience** architecting mission-critical IoT telemetry backends, high-concurrency event-driven architectures, and distributed renewable energy monitoring platforms.
 
-- ☀️ **Production Fleet Scale (Verified Live):** Direct architecture owner of Involtics SolarHub platform managing **935.07 kWp installed solar capacity** across **235 commercial and residential plants**, **4,916+ live dataloggers**, and **187+ industrial inverters** (**21.90 kW live**, **457.53 kWh/day**, **16511.60 kWh/mo**, **83.74 MWh total**) with **99.9% uptime**.
+- ☀️ **Production Fleet Scale (Verified Live):** Direct architecture owner of Involtics SolarHub platform managing **935.07 kWp installed solar capacity** across **235 commercial and residential plants**, **4,916+ live dataloggers**, and **187+ industrial inverters** (**21.90 kW live**, **457.53 kWh/day**, **16432.00 kWh/mo**, **83.68 MWh total**) with **99.9% uptime**.
 - ⚡ **High-Throughput Telemetry Pipeline:** Operating clustered **Mosquitto MQTT brokers** (TLS/mTLS) ingesting **150,000+ daily telemetry packets (~2 min 15 sec cadence)** (~2-minute telemetry intervals) with peak bursts exceeding **1,700 messages/sec** and zero message loss.
 - 🗄️ **Time-Series Optimization:** Architected partitioned **TimescaleDB hypertables** with automated chunk compression and compound indexing, slashing dashboard analytical query latency by **95%** across **100M+ historical telemetry records**.
 - 🔄 **Enterprise Protocols & Remote Control:** Implemented bidirectional inverter telemetry and parameter control supporting **GB3024 ASCII CRC-16 protocol** and **Deye Modbus RTU V133 protocol** for active/reactive power regulation, work modes, and smart meter integration.
@@ -159,7 +159,7 @@ Distributed multi-server high-availability ecosystem running across dedicated AW
 
 ### 🚀 **Lead Backend & Cloud Systems Engineer** | *Watthut Electronics / Involtics India LLP*
 *Jan 2025 – Present | Greater Noida, India*
-- Direct end-to-end architecture ownership of centralized solar IoT platform managing **935.07 kWp installed solar capacity** across **235 commercial and residential plants**, **4,916+ live dataloggers**, and **187+ industrial inverters** (**21.90 kW live**, **457.53 kWh/day**, **16511.60 kWh/mo**, **83.74 MWh total**) with **99.9% uptime**.
+- Direct end-to-end architecture ownership of centralized solar IoT platform managing **935.07 kWp installed solar capacity** across **235 commercial and residential plants**, **4,916+ live dataloggers**, and **187+ industrial inverters** (**21.90 kW live**, **457.53 kWh/day**, **16432.00 kWh/mo**, **83.68 MWh total**) with **99.9% uptime**.
 - Architected enterprise **Mosquitto MQTT ingestion engine** handling **150,000+ daily telemetry packets (~2 min 15 sec cadence)** (~2-minute telemetry intervals) with peak bursts exceeding **1,700 msgs/sec** and zero packet drops.
 - Designed partitioned **TimescaleDB hypertables** with automated chunk retention and compression, slashing analytical dashboard query latency by **95%** across **100M+ rows**.
 - Implemented full-duplex remote inverter parameter control using **GB3024 ASCII CRC-16** and **Deye Modbus RTU V133**, enabling remote grid-tied/zero-export limits and work-mode switching.
