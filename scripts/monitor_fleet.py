@@ -7,7 +7,7 @@ ENDPOINTS = [
     {
         "name": "SolarHub Dashboard",
         "url": "https://solarhub.involtics.com",
-        "target_ip": "65.1.116.16",
+        "target_ip": "S1-Dashboard (masked)",
         "type": "INVENTA DASHBOARD (3kW 1p)",
         "critical": True,
         "expected": [200, 301, 302]
@@ -15,7 +15,7 @@ ENDPOINTS = [
     {
         "name": "DB Demo API Docs",
         "url": "https://dbdemo.involtics.com/api/docs/",
-        "target_ip": "3.7.128.202",
+        "target_ip": "S2-Core (masked)",
         "type": "INVENTA DATABASE (S2)",
         "critical": True,
         "expected": [200, 301, 302, 401]  # 401 = Basic Auth secured
@@ -23,7 +23,7 @@ ENDPOINTS = [
     {
         "name": "Involtics Main Site",
         "url": "https://involtics.com",
-        "target_ip": "65.2.104.2",
+        "target_ip": "GW-Portal (masked)",
         "type": "COMPANY PORTAL",
         "critical": True,
         "expected": [200, 301, 302]
@@ -31,7 +31,7 @@ ENDPOINTS = [
     {
         "name": "Watthut Main Site",
         "url": "https://watthut.com",
-        "target_ip": "65.2.104.2",
+        "target_ip": "GW-Portal (masked)",
         "type": "WATTHUT PORTAL",
         "critical": True,
         "expected": [200, 301, 302]
@@ -39,7 +39,7 @@ ENDPOINTS = [
     {
         "name": "Watthut Involtics Portal",
         "url": "https://watthut.com/involtics.com",
-        "target_ip": "65.2.104.2",
+        "target_ip": "GW-Portal (masked)",
         "type": "INTEGRATION PORTAL",
         "critical": True,
         "expected": [200, 301, 302]
@@ -47,7 +47,7 @@ ENDPOINTS = [
     {
         "name": "RMS India App",
         "url": "https://rmsindapp.involtics.com",
-        "target_ip": "35.154.17.98",
+        "target_ip": "DC-India (masked)",
         "type": "INDIA DATA CENTER APP",
         "critical": False,
         "expected": [200, 301, 302]
@@ -55,7 +55,7 @@ ENDPOINTS = [
     {
         "name": "RMS Global App",
         "url": "https://rmsapp.involtics.com",
-        "target_ip": "35.154.17.98",
+        "target_ip": "DC-India (masked)",
         "type": "RMS APP",
         "critical": False,
         "expected": [200, 301, 302]
@@ -63,7 +63,7 @@ ENDPOINTS = [
     {
         "name": "RAMS Database",
         "url": "https://rmsdb.involtics.com",
-        "target_ip": "35.154.17.98",
+        "target_ip": "DC-India (masked)",
         "type": "DATABASE SERVER",
         "critical": False,
         "expected": [200, 301, 302]
@@ -155,7 +155,7 @@ md = f"""# 🛡️ Involtics & Watthut Production Fleet Status
 
 ### 📊 Service Health Matrix
 
-| Service | Server IP | Role | Status | Response Time |
+| Service | Node | Role | Status | Response Time |
 |---|---|---|---|---|
 """
 for r in results:
@@ -164,10 +164,10 @@ for r in results:
 md += """
 ---
 ### 📌 Server Infrastructure Mapping
-- **65.1.116.16:** SolarHub Dashboard (`solarhub.involtics.com`) — Inventa Dashboard + String + 3kW 1p
-- **3.7.128.202 (S2):** DB Demo (`dbdemo.involtics.com`) — Inventa Database + Telemetry Pipeline
-- **65.2.104.2:** Company Gateways (`involtics.com`, `watthut.com`, `watthut.com/involtics.com`)
-- **35.154.17.98:** India Data Center Core (`rmsdb.involtics.com`, `rmsindapp.involtics.com`, `rmsapp.involtics.com`)
+- **S1-Dashboard:** SolarHub Dashboard (`solarhub.involtics.com`) — Inventa Dashboard + String + 3kW 1p
+- **S2-Core:** DB Demo (`dbdemo.involtics.com`) — Inventa Database + Telemetry Pipeline
+- **GW-Portal:** Company Gateways (`involtics.com`, `watthut.com`, `watthut.com/involtics.com`)
+- **DC-India:** India Data Center Core (`rmsdb.involtics.com`, `rmsindapp.involtics.com`, `rmsapp.involtics.com`)
 """
 
 if summary_file:
